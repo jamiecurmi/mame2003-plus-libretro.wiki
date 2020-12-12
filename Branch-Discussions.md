@@ -24,7 +24,7 @@ A new option is available, taking a value "default" to use whatever the default 
 
 As an example, 3 versions of space invaders are shown below, with values 0, 1, and 20.
 
-<img src="images/invaders-opacity-1.png" width="200">![opacity 0](images/invaders-opacity-0.png | width=100) [[images/invaders-opacity-1.png]] [[images/invaders-opacity-20.png]]
+<img src="images/invaders-opacity-0.png" width="300"><img src="images/invaders-opacity-1.png" width="300"><img src="images/invaders-opacity-20.png" width="300">
 
 ## Miscellaneous
 
