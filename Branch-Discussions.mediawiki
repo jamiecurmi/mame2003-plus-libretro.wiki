@@ -16,7 +16,16 @@ These are outlined below.
 
 ### Opacity
 
-# Miscellaneous
+As overlays were usually cellophane over the screen, the cellophane was sometimes more visible on certain machines. Some players prefer the cellophane look to be more prominent on their games, while others try to hide the overlay as much as possible, so only the white pixels show colour. Further still, some users don't want the colour and want a pure black and white experience.
+
+A new option is available, taking a value "default" to use whatever the default opacity is, or a whole number from 0 (meaning no overlay) to 25. Additional values of 50 and 70 are useful for debugging.
+
+`mame2003-plus_overlay_opacity = "1"`
+
+As an example, 3 versions of space invaders are shown below, with values 0, 1, and 10.
+
+
+## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
 * Added new game Cosmic Monster II (cosmicm2).
