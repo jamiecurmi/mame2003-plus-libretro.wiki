@@ -24,6 +24,7 @@ A new option is available, taking a value "default" to use whatever the default 
 
 As an example, 3 versions of space invaders are shown below, with values 0, 1, and 10.
 
+[[images/invaders-opacity-0.png]]
 
 ## Miscellaneous
 
