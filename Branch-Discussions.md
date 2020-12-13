@@ -42,7 +42,7 @@ A new type of overlay has been added for drawing right angled triangles. Artwork
 Coordinates of the piece are represent (x,y) and (z,w) in the following situations: 
 
 <p align="center">
-<img src="images/triangle-overlay-coordinates.png">
+<img src="images/triangle-overlay-coordinates.png" width="400">
 </p>
 
 This allows the drawings of the 4 shapes shown above. An example of this use is in Gee Bee. An overlay code snippet:
