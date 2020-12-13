@@ -155,7 +155,7 @@ https://www.arcade-museum.com/game_detail.php?game_id=7356
 <img src="images/clowns.png">
 </p>
 
-## Invaders Deluxe (invaddlx, moonbase)
+## Invaders Deluxe / Space Invaders Part II (invaddlx, moonbase)
 
 Overlay based on actual arcade video sources:
 https://www.youtube.com/watch?v=xnuIEFpZOCM
@@ -209,27 +209,70 @@ Can't find any flyers or videos of cocktail version, so have used same overlay w
 
 ## Phantom II (phantom2)
 
-/* Cannot find any actual arcade footage to show there is an */
-/* overlay, but a light blue colour seems to be the standard */
-/* used in emulators. */
+Cannot find any actual arcade footage to show there is an overlay, but a light blue colour seems to be the standard used in emulators.
+
+<p align="center">
+<img src="images/phantom2.png">
+</p>
+
 
 
 ## Gun Fight (gunfight)
 
-/* Overlay based on actual arcade video sources. */
-/* https://www.youtube.com/watch?v=u5vSZyDhFLo */
-/* Video of actual arcade machine shows yellow screen. */
+Overlay based on actual arcade video sources:
+https://www.youtube.com/watch?v=u5vSZyDhFLo
+
+Video of actual arcade machine shows yellow screen.
+
+<p align="center">
+<img src="images/gunfight.png">
+</p>
 
 ## The Amazing Maze Game (maze)
 
-/* Overlay based on actual arcade video sources. */
-/* https://youtu.be/KITGPAKABlY */
-/* Video of actual arcade machine shows green screen. */
+Overlay based on actual arcade video sources.
+https://youtu.be/KITGPAKABlY
+
+Video of actual arcade machine shows green screen.
+
+<p align="center">
+<img src="images/maze.png">
+</p>
+
+## Space Laser (spclaser, laser, spcewarl)
+
+The only actual screen shots I could find were from: 
+https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3236&image=1 */
+
+The overlay is on a cocktail version and clearly doesn't actually fit correctly with poor overlaps on the scoring area. So this overlay has attempted to mirror the colours and positions of overlays, but fix the scoring area while maintaining the look and feel of the screenshots.
+
+<p align="center">
+<img src="images/spclaser.png">
+</p>
+
+
+## Galaxy Wars (galxwars, galxwar2, galxwart, starw)
+
+Overlay based on images from flyer:
+https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=431&image=1
+
+Overlays are carefully placed to avoid meteors and titles being cut by two overlay colours. */
+
+A slight variant is used in cocktail mode (less colourful scores).
+
+<p align="center">
+<img src="images/galxwars-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/galxwars-cocktail.png">
+</p>
 
 
 ## Yosaku To Donbei (yosakdon, yosakadoa)
 
-/* No known overlay exists, so I have just created one here.  */
+No known overlay exists, so I have just created one here. It can always be turned off by a user using opacity (see above).
+
+<p align="center">
+<img src="images/yosakdon.png">
+</p>
+
 
 ## Miscellaneous
 
