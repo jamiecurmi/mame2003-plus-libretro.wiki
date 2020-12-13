@@ -24,7 +24,9 @@ A new option is available, taking a value "default" to use whatever the default 
 
 As an example, 3 versions of space invaders are shown below, with values 0, 1, and 20.
 
+<p align="center">
 <img src="images/invaders-opacity-0.png" width="300"><img src="images/invaders-opacity-1.png" width="300"><img src="images/invaders-opacity-20.png" width="300">
+</p>
 
 The use of "0" also has the advantage that if a user wants to use their own overlay, they can still use their own, while setting the opacity to 0 for the inbuilt.
 
@@ -39,7 +41,9 @@ A new type of overlay has been added for drawing right angled triangles. Artwork
 
 Coordinates of the piece are represent (x,y) and (z,w) in the following situations: 
 
+<p align="center">
 <img src="images/triangle-overlay-coordinates.png">
+</p>
 
 This allows the drawings of the 4 shapes shown above. An example of this use is in GeeBee. An overlay code snippet:
 
@@ -53,7 +57,9 @@ OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )
 
 produces the following overlay snippet (note 4 triangles and long rectangle in centre of image):
 
+<p align="center">
 <img src="images/geebee-top.png">
+</p>
 
 ### Tags on Overlays
 
@@ -90,7 +96,9 @@ An existing configuration option is `mame2003-plus_art_resolution`. This previou
 
 This has been expanded to take any integer from 1 to 8. Note that devices such as raspberry pi do not currently have the power to do more than 2 or 3. And example of this resolution factor is below, at 1, 2 and 4.
 
+<p align="center">
 <img src="images/canyon-1.png"><img src="images/canyon-2.png"><img src="images/canyon-4.png">
+</p>
 
 ## Overlays
 
