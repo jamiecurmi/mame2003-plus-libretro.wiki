@@ -353,6 +353,26 @@ Overlay based on colours shown in videos:
 <img src="images/solarq-1.png">
 </p>
 
+## Dead Eye (deadeye)
+
+Often this overlay is shown with blue trousers on the player. This actually ruins game play and is likely a misplacement of blue that was meant to go on the text below the game field. The game field should be all white as with Gypsy Juggler. I can find no sources for colours, so have assumed colours as in Gypsy Juggler which does have a source:
+* https://www.youtube.com/watch?v=aDW51awYLnE
+
+<p align="center">
+<img src="images/deadeye-1.png">
+</p>
+
+## Gypsy Juggler (gypsyjug)
+
+Video from
+* https://www.youtube.com/watch?v=aDW51awYLnE
+
+show that, although people often overlay coloured pants on the juggler, the arcade game did not have these. This overlay follows that shown in the video.
+
+<p align="center">
+<img src="images/gypsyjug-1.png">
+</p>
+
 ## Gee Bee (geebee)
 
 Overlay based on videos and images from:
