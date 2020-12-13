@@ -171,7 +171,7 @@ This is specifically for invaddlx, but also works for moonbase.
 Cannot find any actual footage of a real arcade machine. Generally it was just a conversion of Space Invaders. Have adjusted the red overlay from what is generally used to ensure your ship doesn't go partly red when near the top of the screen.
 
 <p align="center">
-<img src="images/invrvnge.png">
+<img src="images/invrvnge-1.png">
 </p>
 
 ## Space Invaders II (invad2ct)
@@ -179,7 +179,7 @@ Cannot find any actual footage of a real arcade machine. Generally it was just a
 Real arcade footage exists but actual overlay colours can't easily be determined. Updated overlays to ensure invaders don't get two overlays on same row. Fixed yellow overlay which was misplaced. Added an extra overlay to ensure player 2 also gets the same number of overlays.
 
 <p align="center">
-<img src="images/invad2ct.png">
+<img src="images/invad2ct-1.png">
 </p>
 
 ## Space Stranger (sstrangr)
