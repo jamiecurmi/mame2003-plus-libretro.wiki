@@ -366,6 +366,61 @@ The cocktail version has more colour around the edges, but no colour in the cent
 <img src="images/geebee-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/geebee-cocktail.png">
 </p>
 
+## Circus (circus)
+
+Overlay colours are based on the video shown here:
+* https://www.youtube.com/watch?v=bFm3b7e2tV8 
+
+The original overlay overlaps the edges, which is authentic to the real machine, though a little ugly and likely just because of limited ability to do overlays back in 1977. For the authentic look, uncomment the definition below and recompile.
+
+`#define USE_AUTHENTIC_OVERLAY 1`
+
+<p align="center">
+<img src="images/circus-1.png">
+</p>
+
+## Ripcord (ripcord)
+
+There does not appear to be any known overlays for this game, so one has been created for completion. It can always be turned off by a user using opacity (see above).
+
+<p align="center">
+<img src="images/ripcord-1.png">
+</p>
+
+## Crash (crash)
+
+I can't find any evidence of there ever being an overlay for this game, but since this seems to be the accepted overlay often used, I have included it. 
+
+<p align="center">
+<img src="images/crash-1.png">
+</p>
+
+## Navarone (navalone)
+
+I can find no evidence of there ever being an overlay for this game though there is a common look and feel used on many implementations of an overlay, so a similar look and feel has been added here in that spirit.
+
+There is also an overlay for cocktail mode that is less impressive and less complex due to the screen reversal process limiting what an overlay can do on such setups. We handle both overlays, depending on dip switch (restart required). It can always be turned off by a user using opacity (see above).
+
+<p align="center">
+<img src="images/navalone-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/navalone-cocktail.png">
+</p>
+
+## Kaitei Takara Sagashi (kaitei)
+
+I can find no evidence of there ever being an overlay for this game. I have created one for it as this game deserves a good overlay as it is a gem that few people know about. There is also an overlay for cocktail mode that is less impressive and less complex due to the screen reversal process limiting what an overlay can do on such setups. We handle both overlays, depending on dip switch (restart required). It can always be turned off by a user using opacity (see above).
+
+<p align="center">
+<img src="images/kaitei-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/kaitei-cocktail.png">
+</p>
+
+## SOS (sos)
+
+I can find no evidence of there ever being an overlay for this game. I have created a simple one for it here. It works in both upright and cocktail mode. It can always be turned off by a user using opacity (see above).
+
+<p align="center">
+<img src="images/sos-1.png">
+</p>
+
 ## Yosaku To Donbei (yosakdon, yosakadoa)
 
 No known overlay exists, so I have just created one here. It can always be turned off by a user using opacity (see above).
