@@ -45,7 +45,7 @@ Coordinates of the piece are represent (x,y) and (z,w) in the following situatio
 <img src="images/triangle-overlay-coordinates.png">
 </p>
 
-This allows the drawings of the 4 shapes shown above. An example of this use is in GeeBee. An overlay code snippet:
+This allows the drawings of the 4 shapes shown above. An example of this use is in Gee Bee. An overlay code snippet:
 
 ```C
 OVERLAY_RECT( 4*8,  4*8, 5*8, 24*8, OVERLAY_ORANGE )
@@ -281,6 +281,73 @@ A slight variant is used in cocktail mode (less colourful scores).
 <img src="images/galxwars-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/galxwars-cocktail.png">
 </p>
 
+## Omega Race (omegrace)
+
+The overlay was removed in 2019-01-02 based on report that this yellow overlay is not accurate to original hardware. This has been reinstated based on evidence of two sources of original hardware showing overlay colour:
+* https://www.youtube.com/watch?v=PTb5JVCPc2g
+* https://www.youtube.com/watch?v=BgIYtzccPnw
+
+Also shown as yellow in flyer:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=752&image=1
+
+and in flyer:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=752&image=2
+
+## Avalanche (avalnche)
+
+Overlay based on images:
+* https://images.launchbox-app.com/e2efac7f-8256-4345-8854-7b540c6b72fa.png
+* https://missilecommand.files.wordpress.com/2019/03/47398407361_f2b8776126_z.jpg
+* https://www.arcade-museum.com/images/118/11812420501.jpg
+
+The colour scheme usually used here is not based on evidence from photos. The score in photos is always white, and only in one photo does the white look "cyan", most likely just a colour-balance issue.
+
+Realistically, they are meant to be snowballs, so it is unlikely Atari meant to colour the snowballs cyan.
+
+Exact location of the orange is debateable, as it is missing in one shot and misplaced in another; it is assumed it covered through to the bottom of the final top layer.
+
+## Super Breakout (sbrkout)
+
+Overlay colours are based on the flyer shown here:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3417&image=2
+
+The original overlay overlaps the edges, which is authentic to the real machine, though a little ugly and likely just because of limited ability to do overlays back in 1978. For the authentic look, uncomment the definition below and recompile.
+
+`#define USE_AUTHENTIC_OVERLAY 1`
+
+## Star Castle (starcas)
+
+Overlay based on colours shown in videos:
+* https://www.youtube.com/watch?v=D6DkKPy3Q_I
+* https://www.youtube.com/watch?v=8HHRCA6CS8k
+
+Overlay is quite visible in a lot of machines so is reproduced faithfully here. Can always be adjusted with opacity option (see above).
+
+## Tailgunner (tailg)
+
+Overlay based on colours shown in videos:
+* https://www.youtube.com/watch?v=kbm5sw2eHQs 
+* https://www.youtube.com/watch?v=9mMjxeSmUrs 
+
+## Sundance (sundance)
+
+Overlay based on colours shown in video:
+* https://www.youtube.com/watch?v=MPGpq6iTetk
+
+## Solar Quest (solarq)
+
+Overlay based on colours shown in videos:
+* https://www.youtube.com/watch?v=jQdK9k86Ivw
+* https://www.youtube.com/watch?v=I2fKvSmph8g
+
+## Gee Bee (geebee)
+
+Overlay based on videos and images from:
+* https://i.pinimg.com/originals/9b/83/96/9b8396594c729f6f943ab052be1699d3.jpg
+* https://www.youtube.com/watch?v=dGPQ3-0W5v8
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3098&image=3
+
+The cocktail version has more colour around the edges, but no colour in the centre. The upright version has more colour in the top centre, but is white at the bottom. We handle both overlays, depending on dip switch (restart required).
 
 ## Yosaku To Donbei (yosakdon, yosakadoa)
 
