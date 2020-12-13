@@ -26,6 +26,31 @@ As an example, 3 versions of space invaders are shown below, with values 0, 1, a
 
 <img src="images/invaders-opacity-0.png" width="300"><img src="images/invaders-opacity-1.png" width="300"><img src="images/invaders-opacity-20.png" width="300">
 
+The use of "0" also has the advantage that if a user wants to use their own overlay, they can still use their own, while setting the opacity to 0 for the inbuilt.
+
+### New overlay type: Triangle
+
+A new type of overlay has been added for drawing right angled triangles.
+
+Coordinates of the piece are represent (x,y) and (z,w) in the following situations: 
+
+ (x,y)                     (z,w)
+      X                         X********
+      ***                         *******
+      *****                         *****
+      *******                         ***
+      ********X                         X
+               (z,w)                     (x,y)
+
+               (z,w)                     (x,y)
+              X                 ********X
+            ***                 *******
+          *****                 *****
+        *******                 ***
+      X********                 X
+ (x,y)                     (z,w)
+
+
 ## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
