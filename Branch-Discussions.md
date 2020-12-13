@@ -50,7 +50,13 @@ Coordinates of the piece are represent (x,y) and (z,w) in the following situatio
       X********                 X
  (x,y)                     (z,w)
 
+This allows the drawings of the 4 shapes shown above. An example of this use is in GeeBee. An overlay code snippet:
 
+`       OVERLAY_RECT( 4*8,  4*8, 5*8, 24*8, OVERLAY_ORANGE )
+        OVERLAY_TRI(  4*8, 25*8, 5*8, 24*8, OVERLAY_GREEN )
+        OVERLAY_TRI(  5*8, 24*8, 4*8, 25*8, OVERLAY_ORANGE )
+        OVERLAY_TRI(  5*8,  4*8, 4*8,  3*8, OVERLAY_GREEN )
+        OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )`
 ## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
