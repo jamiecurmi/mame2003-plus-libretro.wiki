@@ -116,6 +116,21 @@ Also added an overlay for cocktail mode. This is harder to base on a "standard" 
 <img src="images/invaders-opacity-1.png">&nbsp;&nbsp;&nbsp;<img src="images/invaders-cocktail.png">
 </p>
 
+## Cosmic Monster (cosmicmo) and Cosmic Monster II (cosmicm2)
+
+Overlay comes from this page: 
+https://www.proxibid.com/Art-Antiques-Collectibles/Collectibles/COSMIC-MONSTERS-II-UNIVERSAL-ARCADE-GAME-SOLD-AS-IS-TURNS-ON-BUT-SCREEN-DOESN-T-OPERATE-PROPER/lotInformation/43093078
+
+The overlay is for Cosmic Monsters II, but we assume they had similar overlays, so apply to both.
+
+Unlike most emulators with an overlay for this game the actual machine seems to suggest the overlay is as below (that is, yellow, cyan, purple, green, yellow).
+
+There is no known photos of an overlay for cocktail mode, so I've made a variant to handle this so both players get the same look from either side.
+
+<p align="center">
+<img src="images/cosmicmo-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/cosmicmo-cocktail.png">
+</p>
+
 ## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
