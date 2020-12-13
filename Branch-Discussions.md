@@ -22,10 +22,41 @@ A new option is available, taking a value "default" to use whatever the default 
 
 `mame2003-plus_overlay_opacity = "1"`
 
-As an example, 3 versions of space invaders are shown below, with values 0, 1, and 10.
+As an example, 3 versions of space invaders are shown below, with values 0, 1, and 20.
 
-[[images/invaders-opacity-0.png]] [[images/invaders-opacity-1.png]] [[images/invaders-opacity-10.png]]
+<img src="images/invaders-opacity-0.png" width="300"><img src="images/invaders-opacity-1.png" width="300"><img src="images/invaders-opacity-20.png" width="300">
 
+The use of "0" also has the advantage that if a user wants to use their own overlay, they can still use their own, while setting the opacity to 0 for the inbuilt.
+
+### New overlay type: Triangle
+
+A new type of overlay has been added for drawing right angled triangles.
+
+Coordinates of the piece are represent (x,y) and (z,w) in the following situations: 
+
+ (x,y)                     (z,w)
+      X                         X********
+      ***                         *******
+      *****                         *****
+      *******                         ***
+      ********X                         X
+               (z,w)                     (x,y)
+
+               (z,w)                     (x,y)
+              X                 ********X
+            ***                 *******
+          *****                 *****
+        *******                 ***
+      X********                 X
+ (x,y)                     (z,w)
+
+This allows the drawings of the 4 shapes shown above. An example of this use is in GeeBee. An overlay code snippet:
+
+`       OVERLAY_RECT( 4*8,  4*8, 5*8, 24*8, OVERLAY_ORANGE )
+        OVERLAY_TRI(  4*8, 25*8, 5*8, 24*8, OVERLAY_GREEN )
+        OVERLAY_TRI(  5*8, 24*8, 4*8, 25*8, OVERLAY_ORANGE )
+        OVERLAY_TRI(  5*8,  4*8, 4*8,  3*8, OVERLAY_GREEN )
+        OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )`
 ## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
