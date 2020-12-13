@@ -51,9 +51,36 @@ OVERLAY_TRI(  5*8,  4*8, 4*8,  3*8, OVERLAY_GREEN )
 OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )
 ```
 
-produces the following overlay snippet:
+produces the following overlay snippet (note 4 triangles and long rectangle in centre of image):
 
 <img src="images/geebee-top.png">
+
+### Tags on overlays
+
+Overlay pieces can be optionally tagged with new macros that end with `_TAG` and take a tag name as an argument.
+
+```C
+#define COCKTAIL_ONLY           "cocktail"
+#define UPRIGHT_ONLY            "upright"
+...
+OVERLAY_RECT_TAG( UPRIGHT_ONLY, 1*8, 3*8, 2*8, 25*8, OVERLAY_PURPLE )
+```
+
+By tagging some overlays, code can decide when to apply an overlay. One use of this is to have different overlays for upright and cocktail mode. Code can then do something along the following lines to choose which overlay to use:
+
+```C
+VIDEO_START( geebee )
+{
+        if( video_start_generic() )
+                return 1;
+
+        /* Change overlay based on mode */
+        artwork_show(UPRIGHT_ONLY, (readinputport(2) & 0x01) == 0);
+        artwork_show(COCKTAIL_ONLY, (readinputport(2) & 0x01) != 0);
+
+        return 0;
+}
+```
 
 ## Miscellaneous
 
