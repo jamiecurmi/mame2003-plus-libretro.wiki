@@ -104,7 +104,7 @@ The green overlay was originally too high, so has been adjusted. The red was too
 
 Also added an overlay for cocktail mode. This is harder to base on a "standard" given there appear to be so many overlays for cocktails. I've gone with this source: https://i.ebayimg.com/thumbs/images/g/lDMAAOSw2WheBkDx/s-l225.jpg which ensures the same look no matter which side of the machine the player is on.
 
-<img src="images/invaders-opacity-1.png"> <img src="images/invaders-cocktail.png">
+<img src="images/invaders-opacity-1.png">&nbsp;&nbsp;&nbsp;<img src="images/invaders-cocktail.png">
 
 ## Miscellaneous
 
