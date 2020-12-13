@@ -34,7 +34,8 @@ A new type of overlay has been added for drawing right angled triangles. Artwork
 
 ```C
 #define OVERLAY_TRI(x,y,z,w,c) ...
-#define OVERLAY_TRI_NOBLEND(x,y,z,w,c) ...`
+#define OVERLAY_TRI_NOBLEND(x,y,z,w,c) ...
+```
 
 Coordinates of the piece are represent (x,y) and (z,w) in the following situations: 
 
@@ -47,7 +48,8 @@ OVERLAY_RECT( 4*8,  4*8, 5*8, 24*8, OVERLAY_ORANGE )
 OVERLAY_TRI(  4*8, 25*8, 5*8, 24*8, OVERLAY_GREEN )
 OVERLAY_TRI(  5*8, 24*8, 4*8, 25*8, OVERLAY_ORANGE )
 OVERLAY_TRI(  5*8,  4*8, 4*8,  3*8, OVERLAY_GREEN )
-OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )`
+OVERLAY_TRI(  4*8,  3*8, 5*8,  4*8, OVERLAY_ORANGE )
+```
 
 produces the following overlay snippet:
 
