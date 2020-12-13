@@ -131,7 +131,7 @@ There is no known photos of an overlay for cocktail mode, so I've made a variant
 <img src="images/cosmicmo-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/cosmicmo-cocktail.png">
 </p>
 
-## Datsun 280 ZZZAP (d280zzzap)
+## Datsun 280 ZZZAP (280zzzap)
 
 Overlay based on actual arcade video sources:
 https://www.youtube.com/watch?v=0RA-42dPnPk
@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=hmyVEJzgvZ0&feature=emb_logo
 Colour is much closer to cyan in videos and photos.
 
 <p align="center">
-<img src="images/d280zzzap-1.png">
+<img src="images/280zzzap-1.png">
 </p>
 
 The game usually has an overlay with a car on screen. This is not included.
