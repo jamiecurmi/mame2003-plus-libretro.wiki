@@ -28,7 +28,7 @@ As an example, 3 versions of space invaders are shown below, with values 0, 1, a
 
 The use of "0" also has the advantage that if a user wants to use their own overlay, they can still use their own, while setting the opacity to 0 for the inbuilt.
 
-### New overlay type: Triangle
+### New Overlay Type: Triangle
 
 A new type of overlay has been added for drawing right angled triangles. Artwork macros for triangles have been added to existing rectangle and circle/disk macros:
 
@@ -55,7 +55,7 @@ produces the following overlay snippet (note 4 triangles and long rectangle in c
 
 <img src="images/geebee-top.png">
 
-### Tags on overlays
+### Tags on Overlays
 
 Overlay pieces can be optionally tagged with new macros that end with `_TAG` and take a tag name as an argument.
 
@@ -81,6 +81,16 @@ VIDEO_START( geebee )
         return 0;
 }
 ```
+
+Overlays without tags are always applied, so totally backward compatible with existing overlay code.
+
+### Artwork Resolution
+
+An existing configuration option is `mame2003-plus_art_resolution`. This previously took a default value of 1, or the value 2.
+
+This has been expanded to take any integer from 1 to 8. Note that devices such as raspberry pi do not currently have the power to do more than 2 or 3. And example of this resolution factor is below, at 1, 2 and 4.
+
+<img src="images/canyon-1.png"><img src="images/canyon-2.png"><img src="images/canyon-4.png">
 
 ## Miscellaneous
 
