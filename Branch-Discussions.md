@@ -92,6 +92,21 @@ This has been expanded to take any integer from 1 to 8. Note that devices such a
 
 <img src="images/canyon-1.png"><img src="images/canyon-2.png"><img src="images/canyon-4.png">
 
+## Overlays
+
+Many of the overlays have been overhauled or added. In some cases, overlays for cocktail mode have been added for the first time.
+
+### Space Invaders (invaders)
+
+Overlay based on actual arcade video sources: https://www.youtube.com/watch?v=1uSzmzZP1s8 
+
+The green overlay was originally too high, so has been adjusted. The red was too low, and should have been just down to the row for the UFO, so has been adjusted. 
+
+Also added an overlay for cocktail mode. This is harder to base on a "standard" given there appear to be so many overlays for cocktails. I've gone with this source: https://i.ebayimg.com/thumbs/images/g/lDMAAOSw2WheBkDx/s-l225.jpg which ensures the same look no matter which side of the machine the player is on.
+
+<img src="images/invaders-opacity-1.png"><img src="images/invaders-cocktail.png">
+
+
 ## Miscellaneous
 
 * Added new game Indian Battle (indianbt). Has sound but is missing background music (more a blessing than a curse).
