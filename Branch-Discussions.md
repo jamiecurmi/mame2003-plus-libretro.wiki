@@ -24,7 +24,7 @@ A new option is available, taking a value "default" to use whatever the default 
 
 As an example, 3 versions of space invaders are shown below, with values 0, 1, and 20.
 
-<img src="images/invaders-opacity-0.png" width="300"><img src="images/invaders-opacity-1.png" width="300"><img src="images/invaders-opacity-20.png" width="300">
+<img src="images/invaders-opacity-0.png" width="300">&nbsp;&nbsp;<img src="images/invaders-opacity-1.png" width="300">&nbsp;&nbsp;<img src="images/invaders-opacity-20.png" width="300">
 
 The use of "0" also has the advantage that if a user wants to use their own overlay, they can still use their own, while setting the opacity to 0 for the inbuilt.
 
@@ -90,7 +90,7 @@ An existing configuration option is `mame2003-plus_art_resolution`. This previou
 
 This has been expanded to take any integer from 1 to 8. Note that devices such as raspberry pi do not currently have the power to do more than 2 or 3. And example of this resolution factor is below, at 1, 2 and 4.
 
-<img src="images/canyon-1.png"><img src="images/canyon-2.png"><img src="images/canyon-4.png">
+<img src="images/canyon-1.png">&nbsp;&nbsp;<img src="images/canyon-2.png">&nbsp;&nbsp;<img src="images/canyon-4.png">
 
 ## Overlays
 
