@@ -212,10 +212,8 @@ Can't find any flyers or videos of cocktail version, so have used same overlay w
 Cannot find any actual arcade footage to show there is an overlay, but a light blue colour seems to be the standard used in emulators.
 
 <p align="center">
-<img src="images/phantom2.png">
+<img src="images/phantom2-1.png">
 </p>
-
-
 
 ## Gun Fight (gunfight)
 
@@ -225,7 +223,7 @@ https://www.youtube.com/watch?v=u5vSZyDhFLo
 Video of actual arcade machine shows yellow screen.
 
 <p align="center">
-<img src="images/gunfight.png">
+<img src="images/gunfight-1.png">
 </p>
 
 ## The Amazing Maze Game (maze)
@@ -236,18 +234,18 @@ https://youtu.be/KITGPAKABlY
 Video of actual arcade machine shows green screen.
 
 <p align="center">
-<img src="images/maze.png">
+<img src="images/maze-1.png">
 </p>
 
 ## Space Laser (spclaser, laser, spcewarl)
 
 The only actual screen shots I could find were from: 
-https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3236&image=1 */
+https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3236&image=1
 
 The overlay is on a cocktail version and clearly doesn't actually fit correctly with poor overlaps on the scoring area. So this overlay has attempted to mirror the colours and positions of overlays, but fix the scoring area while maintaining the look and feel of the screenshots.
 
 <p align="center">
-<img src="images/spclaser.png">
+<img src="images/spclaser-1.png">
 </p>
 
 
@@ -256,7 +254,7 @@ The overlay is on a cocktail version and clearly doesn't actually fit correctly 
 Overlay based on images from flyer:
 https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=431&image=1
 
-Overlays are carefully placed to avoid meteors and titles being cut by two overlay colours. */
+Overlays are carefully placed to avoid meteors and titles being cut by two overlay colours.
 
 A slight variant is used in cocktail mode (less colourful scores).
 
@@ -270,7 +268,7 @@ A slight variant is used in cocktail mode (less colourful scores).
 No known overlay exists, so I have just created one here. It can always be turned off by a user using opacity (see above).
 
 <p align="center">
-<img src="images/yosakdon.png">
+<img src="images/yosakdon-1.png">
 </p>
 
 
