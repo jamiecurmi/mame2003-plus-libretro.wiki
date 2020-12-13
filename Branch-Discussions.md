@@ -140,7 +140,7 @@ https://www.youtube.com/watch?v=hmyVEJzgvZ0&feature=emb_logo
 Colour is much closer to cyan in videos and photos.
 
 <p align="center">
-<img src="images/d280zzzap.png">
+<img src="images/d280zzzap-1.png">
 </p>
 
 The game usually has an overlay with a car on screen. This is not included.
@@ -152,7 +152,7 @@ https://www.youtube.com/watch?v=NajsSj3nRQI
 https://www.arcade-museum.com/game_detail.php?game_id=7356
 
 <p align="center">
-<img src="images/clowns.png">
+<img src="images/clowns-1.png">
 </p>
 
 ## Invaders Deluxe / Space Invaders Part II (invaddlx, moonbase)
@@ -163,7 +163,7 @@ https://www.youtube.com/watch?v=xnuIEFpZOCM
 This is specifically for invaddlx, but also works for moonbase.
 
 <p align="center">
-<img src="images/invaddlx.png">
+<img src="images/invaddlx-1.png">&nbsp;&nbsp;&nbsp;<img src="images/invaddlx-2.png">
 </p>
 
 ## Invaders Revenge (invrvnge, invrvnga)
