@@ -106,11 +106,17 @@ Many of the overlays have been overhauled or added. In some cases, overlays for 
 
 ### Space Invaders (invaders)
 
-Overlay based on actual arcade video sources: https://www.youtube.com/watch?v=1uSzmzZP1s8 
+Overlay based on actual arcade video sources:
+
+https://www.youtube.com/watch?v=1uSzmzZP1s8 
 
 The green overlay was originally too high, so has been adjusted. The red was too low, and should have been just down to the row for the UFO, so has been adjusted. 
 
-Also added an overlay for cocktail mode. This is harder to base on a "standard" given there appear to be so many overlays for cocktails. I've gone with this source: https://i.ebayimg.com/thumbs/images/g/lDMAAOSw2WheBkDx/s-l225.jpg which ensures the same look no matter which side of the machine the player is on.
+Also added an overlay for cocktail mode. This is harder to base on a "standard" given there appear to be so many overlays for cocktails. I've gone with this source:
+
+https://i.ebayimg.com/thumbs/images/g/lDMAAOSw2WheBkDx/s-l225.jpg
+
+which ensures the same look no matter which side of the machine the player is on.
 
 <p align="center">
 <img src="images/invaders-opacity-1.png">&nbsp;&nbsp;&nbsp;<img src="images/invaders-cocktail.png">
@@ -118,7 +124,8 @@ Also added an overlay for cocktail mode. This is harder to base on a "standard" 
 
 ## Cosmic Monsters (cosmicmo) and Cosmic Monsters II (cosmicm2)
 
-Overlay comes from this page: 
+Overlay comes from this page:
+
 https://www.proxibid.com/Art-Antiques-Collectibles/Collectibles/COSMIC-MONSTERS-II-UNIVERSAL-ARCADE-GAME-SOLD-AS-IS-TURNS-ON-BUT-SCREEN-DOESN-T-OPERATE-PROPER/lotInformation/43093078
 
 The overlay is for Cosmic Monsters II, but we assume they had similar overlays, so apply to both.
@@ -134,7 +141,9 @@ There is no known photos of an overlay for cocktail mode, so I've made a variant
 ## Datsun 280 ZZZAP (280zzzap)
 
 Overlay based on actual arcade video sources:
+
 https://www.youtube.com/watch?v=0RA-42dPnPk
+
 https://www.youtube.com/watch?v=hmyVEJzgvZ0&feature=emb_logo
 
 Colour is much closer to cyan in videos and photos.
@@ -148,7 +157,9 @@ The game usually has an overlay with a car on screen. This is not included.
 ## Clowns (clowns, clowns1)
 
 Overlay based on actual arcade video sources:
+
 https://www.youtube.com/watch?v=NajsSj3nRQI
+
 https://www.arcade-museum.com/game_detail.php?game_id=7356
 
 <p align="center">
@@ -158,6 +169,7 @@ https://www.arcade-museum.com/game_detail.php?game_id=7356
 ## Invaders Deluxe / Space Invaders Part II (invaddlx, moonbase)
 
 Overlay based on actual arcade video sources:
+
 https://www.youtube.com/watch?v=xnuIEFpZOCM
 
 This is specifically for invaddlx, but also works for moonbase.
@@ -185,7 +197,9 @@ Real arcade footage exists but actual overlay colours can't easily be determined
 ## Space Stranger (sstrangr)
 
 Overlay colours are based on the upright machine overlays shown in sources:
+
 https://www.rotheblog.com/2019/07/classic-arcade-games/space-stranger-arcade-upright-yachiyo-electronics/
+
 https://www.arcade-museum.com/game_detail.php?game_id=18021
 
 The overlay on the shields appears red in the first, and orange in the second; it is quite possible it was a red overlay on top of the larger yellow overlay, making orange, so orange is used in the overlay.
@@ -199,6 +213,7 @@ There is also, shown in the second URL, an overlay for the cocktail variant; jus
 ## Ozma Wars (ozmawars, ozmawar2, solfight, spaceph)
 
 Overlay based on flyer:
+
 https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=5784&image=2
 
 Can't find any flyers or videos of cocktail version, so have used same overlay with different top and bottom to work in upside down mode.
@@ -218,6 +233,7 @@ Cannot find any actual arcade footage to show there is an overlay, but a light b
 ## Gun Fight (gunfight)
 
 Overlay based on actual arcade video sources:
+
 https://www.youtube.com/watch?v=u5vSZyDhFLo
 
 Video of actual arcade machine shows yellow screen.
@@ -229,6 +245,7 @@ Video of actual arcade machine shows yellow screen.
 ## The Amazing Maze Game (maze)
 
 Overlay based on actual arcade video sources.
+
 https://youtu.be/KITGPAKABlY
 
 Video of actual arcade machine shows green screen.
@@ -240,6 +257,7 @@ Video of actual arcade machine shows green screen.
 ## Space Laser (spclaser, laser, spcewarl)
 
 The only actual screen shots I could find were from: 
+
 https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=3236&image=1
 
 The overlay is on a cocktail version and clearly doesn't actually fit correctly with poor overlaps on the scoring area. So this overlay has attempted to mirror the colours and positions of overlays, but fix the scoring area while maintaining the look and feel of the screenshots.
@@ -252,6 +270,7 @@ The overlay is on a cocktail version and clearly doesn't actually fit correctly 
 ## Galaxy Wars (galxwars, galxwar2, galxwart, starw)
 
 Overlay based on images from flyer:
+
 https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=431&image=1
 
 Overlays are carefully placed to avoid meteors and titles being cut by two overlay colours.
