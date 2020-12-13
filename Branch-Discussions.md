@@ -184,16 +184,52 @@ Real arcade footage exists but actual overlay colours can't easily be determined
 
 ## Space Stranger (sstrangr)
 
-Overlay colours are based on the upright machine overlays shown */
-/* in https://www.rotheblog.com/2019/07/classic-arcade-games/space-stranger-arcade-upright-yachiyo-electronics/ */
-/* and https://www.arcade-museum.com/game_detail.php?game_id=18021 */
-/* The overlay on the shields appears red in the first, and orange */
-/* in the second; it is quite possible it was a red overlay on top */
-/* of the larger yellow overlay, making orange, so orange is used */
-/* in the overlay. */
-/* There is also, shown in the second URL, an overlay for the */
-/* cocktail varient; just blue and yellow. This is used in cocktail */
-/* mode, though cocktail mode implementation is broken currently. */
+Overlay colours are based on the upright machine overlays shown in sources:
+https://www.rotheblog.com/2019/07/classic-arcade-games/space-stranger-arcade-upright-yachiyo-electronics/
+https://www.arcade-museum.com/game_detail.php?game_id=18021
+
+The overlay on the shields appears red in the first, and orange in the second; it is quite possible it was a red overlay on top of the larger yellow overlay, making orange, so orange is used in the overlay.
+
+There is also, shown in the second URL, an overlay for the cocktail variant; just blue and yellow. This is used in cocktail mode, though cocktail mode implementation is broken currently.
+
+<p align="center">
+<img src="images/sstrangr-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/sstrangr-cocktail.png">
+</p>
+
+## Ozma Wars (ozmawars, ozmawar2, solfight, spaceph)
+
+Overlay based on flyer:
+https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=5784&image=2
+
+Can't find any flyers or videos of cocktail version, so have used same overlay with different top and bottom to work in upside down mode.
+
+<p align="center">
+<img src="images/ozmawars-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/ozmawars-cocktail.png">
+</p>
+
+## Phantom II (phantom2)
+
+/* Cannot find any actual arcade footage to show there is an */
+/* overlay, but a light blue colour seems to be the standard */
+/* used in emulators. */
+
+
+## Gun Fight (gunfight)
+
+/* Overlay based on actual arcade video sources. */
+/* https://www.youtube.com/watch?v=u5vSZyDhFLo */
+/* Video of actual arcade machine shows yellow screen. */
+
+## The Amazing Maze Game (maze)
+
+/* Overlay based on actual arcade video sources. */
+/* https://youtu.be/KITGPAKABlY */
+/* Video of actual arcade machine shows green screen. */
+
+
+## Yosaku To Donbei (yosakdon, yosakadoa)
+
+/* No known overlay exists, so I have just created one here.  */
 
 ## Miscellaneous
 
