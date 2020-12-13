@@ -9,7 +9,7 @@ libretro/mame2003-plus-libretro includes the ability for coded overlays for a nu
 * The ability to change the opacity of the overlay on a game-by-game basis (or turn it off).
 * A new overlay shape (triangle).
 * Tag overlays easily to allow code to alter overlays based on dip switches (for example).
-* Added ability to scale artwork by more than a factor of 2 (need fast hardware).
+* Added ability to scale artwork by more than a resolution factor of 2 (need fast hardware).
 * Documentation (code comments) on how to actually use the overlays in code.
 
 These are outlined below.
