@@ -159,7 +159,7 @@ Overlay based on actual arcade video sources:
 <img src="images/clowns-1.png">
 </p>
 
-## Invaders Deluxe / Space Invaders Part II (invaddlx, moonbase)
+## Space Invaders Deluxe / Space Invaders Part II (invaddlx, moonbase)
 
 Overlay based on actual arcade video sources:
 * https://www.youtube.com/watch?v=xnuIEFpZOCM
