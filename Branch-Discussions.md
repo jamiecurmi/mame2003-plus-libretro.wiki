@@ -116,7 +116,7 @@ Also added an overlay for cocktail mode. This is harder to base on a "standard" 
 <img src="images/invaders-opacity-1.png">&nbsp;&nbsp;&nbsp;<img src="images/invaders-cocktail.png">
 </p>
 
-## Cosmic Monster (cosmicmo) and Cosmic Monster II (cosmicm2)
+## Cosmic Monsters (cosmicmo) and Cosmic Monsters II (cosmicm2)
 
 Overlay comes from this page: 
 https://www.proxibid.com/Art-Antiques-Collectibles/Collectibles/COSMIC-MONSTERS-II-UNIVERSAL-ARCADE-GAME-SOLD-AS-IS-TURNS-ON-BUT-SCREEN-DOESN-T-OPERATE-PROPER/lotInformation/43093078
@@ -130,6 +130,70 @@ There is no known photos of an overlay for cocktail mode, so I've made a variant
 <p align="center">
 <img src="images/cosmicmo-upright.png">&nbsp;&nbsp;&nbsp;<img src="images/cosmicmo-cocktail.png">
 </p>
+
+## Datsun 280 ZZZAP (d280zzzap)
+
+Overlay based on actual arcade video sources:
+https://www.youtube.com/watch?v=0RA-42dPnPk
+https://www.youtube.com/watch?v=hmyVEJzgvZ0&feature=emb_logo
+
+Colour is much closer to cyan in videos and photos.
+
+<p align="center">
+<img src="images/d280zzzap.png">
+</p>
+
+The game usually has an overlay with a car on screen. This is not included.
+
+## Clowns (clowns, clowns1)
+
+Overlay based on actual arcade video sources:
+https://www.youtube.com/watch?v=NajsSj3nRQI
+https://www.arcade-museum.com/game_detail.php?game_id=7356
+
+<p align="center">
+<img src="images/clowns.png">
+</p>
+
+## Invaders Deluxe (invaddlx, moonbase)
+
+Overlay based on actual arcade video sources:
+https://www.youtube.com/watch?v=xnuIEFpZOCM
+
+This is specifically for invaddlx, but also works for moonbase.
+
+<p align="center">
+<img src="images/invaddlx.png">
+</p>
+
+## Invaders Revenge (invrvnge, invrvnga)
+
+Cannot find any actual footage of a real arcade machine. Generally it was just a conversion of Space Invaders. Have adjusted the red overlay from what is generally used to ensure your ship doesn't go partly red when near the top of the screen.
+
+<p align="center">
+<img src="images/invrvnge.png">
+</p>
+
+## Space Invaders II (invad2ct)
+
+Real arcade footage exists but actual overlay colours can't easily be determined. Updated overlays to ensure invaders don't get two overlays on same row. Fixed yellow overlay which was misplaced. Added an extra overlay to ensure player 2 also gets the same number of overlays.
+
+<p align="center">
+<img src="images/invad2ct.png">
+</p>
+
+## Space Stranger (sstrangr)
+
+Overlay colours are based on the upright machine overlays shown */
+/* in https://www.rotheblog.com/2019/07/classic-arcade-games/space-stranger-arcade-upright-yachiyo-electronics/ */
+/* and https://www.arcade-museum.com/game_detail.php?game_id=18021 */
+/* The overlay on the shields appears red in the first, and orange */
+/* in the second; it is quite possible it was a red overlay on top */
+/* of the larger yellow overlay, making orange, so orange is used */
+/* in the overlay. */
+/* There is also, shown in the second URL, an overlay for the */
+/* cocktail varient; just blue and yellow. This is used in cocktail */
+/* mode, though cocktail mode implementation is broken currently. */
 
 ## Miscellaneous
 
