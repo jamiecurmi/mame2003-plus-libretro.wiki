@@ -29,6 +29,10 @@ putting physical overlays in the right spot on a monitor.
 We do a little better here by making it just fit, so
 there is less bleed close to edges when driving.
 
+<p align="center">
+<img src="images/superbug-1.png" width="300">
+</p>
+
 ### Lazer Command (lazercmd)
 
 Overlay based on:
@@ -40,6 +44,10 @@ colours shown in the flyer. Note the flyer seems to have a slight
 variation of the game, where the walls are solid; this does not seem
 to be an option.
 
+<p align="center">
+<img src="images/lazercmd-1.png" width="300">
+</p>
+
 ### Meadows Lanes (medlanes)
 
 Overlay based on:
@@ -49,16 +57,28 @@ Overlay based on:
 Basically a green screen. There is a dipswitch option to turn off the
 colour overlay, though this can also be done using artwork settings.
 
+<p align="center">
+<img src="images/medlanes-1.png" width="300">
+</p>
+
 ### Depth Charge (depthch)
 
 Overlay based on sources:
 * https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1701&image=1
+
+<p align="center">
+<img src="images/depthch-1.png" width="300">
+</p>
 
 ### Sea Wolf (seawolf)
 
 Overlay based on actual arcade video sources:
 * https://www.youtube.com/watch?v=sOfa4q3cobM
 * https://www.youtube.com/watch?v=XditKdC7G4I&t=238s
+
+<p align="center">
+<img src="images/seawolf-1.png" width="300">
+</p>
 
 ### The Master of KIN (mastkin)
 
