@@ -29,6 +29,10 @@ putting physical overlays in the right spot on a monitor.
 We do a little better here by making it just fit, so
 there is less bleed close to edges when driving.
 
+<p align="center">
+<img src="images/superbug-1.png" width="300">
+</p>
+
 ### Lazer Command (lazercmd)
 
 Overlay based on:
