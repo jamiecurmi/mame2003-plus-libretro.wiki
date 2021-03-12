@@ -31,47 +31,46 @@ there is less bleed close to edges when driving.
 
 ### Lazer Command (lazercmd)
 
-Overlay based on: */
-/* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1752&image=1 */
-/* The old overlay had colours the reverse of what was shown above */
-/* and also had the green overlay far too bright. This is closer to the */
-/* colours shown in the flyer. Note the flyer seems to have a slight */
-/* variation of the game, where the walls are solid; this does not seem */
-/* to be an option. */
+Overlay based on:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1752&image=1
+
+The old overlay had colours the reverse of what was shown above
+and also had the green overlay far too bright. This is closer to the
+colours shown in the flyer. Note the flyer seems to have a slight
+variation of the game, where the walls are solid; this does not seem
+to be an option.
 
 ### Meadows Lanes (medlanes)
 
-/* Overlay based on: */
-/* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1753&image=1 */
-/* https://www.arcade-museum.com/game_detail.php?game_id=8653 */
-/* Basically a green screen. There is a dipswitch option to turn off the */
-/* colour overlay, though this can also be done using artwork settings. */
+Overlay based on:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1753&image=1
+* https://www.arcade-museum.com/game_detail.php?game_id=8653
 
+Basically a green screen. There is a dipswitch option to turn off the
+colour overlay, though this can also be done using artwork settings.
 
 ### Depth Charge (depthch)
 
-/* Overlay based on sources: */
-/* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1701&image=1 */
-
+Overlay based on sources:
+* https://flyers.arcade-museum.com/?page=flyer&db=videodb&id=1701&image=1
 
 ### Sea Wolf (seawolf)
 
-/* Overlay based on actual arcade video sources: */
-/* https://www.youtube.com/watch?v=sOfa4q3cobM */
-/* https://www.youtube.com/watch?v=XditKdC7G4I&t=238s */
+Overlay based on actual arcade video sources:
+* https://www.youtube.com/watch?v=sOfa4q3cobM
+* https://www.youtube.com/watch?v=XditKdC7G4I&t=238s
 
 ### The Master of KIN (mastkin)
 
 There appear to be no known dumps of The Master of KIN PROMs for the colour maps. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/brown mess that looked terrible.
 
-Not having access to the original photos, I've at least attempted to map the colours to something that works with the game. It is in no way meant to be accurate (given no one knows how the game looked) but it is clearly closer to an actual game colour scheme.
+Not having access to the original photos, I've attempted to map the colours to something that works with the game. It is in no way meant to be accurate (given no one knows how the game looked) but it is clearly closer to an actual game colour scheme.
 
 Interestingly, I suspect the sky was meant to be red in the original, as it would make the bottom part (a beating heart) make more sense. But the game looks weird with a red sky, so I've gone for a more traditional blue. If we can find out the original colours we could improve on this (I've tried to contact the original author of the game but have not had any luck).
 
 ### Note:
 
 Also confirmed there were no overlays on the original machines:
-
 * Fire Truck (firetrk)
 * Bonkers (bbonk)
 * Blue Shark (blueshrk)
