@@ -62,7 +62,7 @@ Overlay based on actual arcade video sources:
 
 ### The Master of KIN (mastkin)
 
-There appear to be no known dumps of The Master of KIN PROMs for the colour maps. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/brown mess that looked terrible.
+There appear to be no known dumps of The Master of KIN colour-map PROMs. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/brown mess that looked terrible.
 
 Not having access to the original photos, I've attempted to map the colours to something that works with the game. It is in no way meant to be accurate (given no one knows how the game looked) but it is clearly closer to an actual game colour scheme.
 
@@ -74,5 +74,5 @@ Also confirmed there were no overlays on the original machines:
 * Fire Truck (firetrk)
 * Bonkers (bbonk)
 * Blue Shark (blueshrk)
-* Bowlers (bowler)
+* Bowling Alley (bowler)
 * Desert Gun (desertgu)
