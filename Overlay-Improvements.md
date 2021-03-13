@@ -82,7 +82,7 @@ Overlay based on actual arcade video sources:
 
 ### The Master of KIN (mastkin)
 
-There appear to be no known dumps of The Master of KIN colour-map PROMs. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/brown mess that looked terrible. For example:
+There appear to be no known dumps of The Master of KIN colour-map PROMs. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/red mess that looked terrible. For example:
 
 <p align="center">
 <img src="images/mastkin-old-1.png" width="300"><img src="images/mastkin-old-2.png" width="300">
