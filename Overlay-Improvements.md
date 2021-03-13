@@ -85,10 +85,20 @@ Overlay based on actual arcade video sources:
 There appear to be no known dumps of The Master of KIN colour-map PROMs. There also appear to be no known photos of the original game or flyers. So, originally a random set of colours were applied. This made the game a green/brown mess that looked terrible. For example:
 
 <p align="center">
-<img src="images/mastkin-old-1.png" width="300"><img src="images/mastkin-old-2.png" width="300"><img src="images/mastkin-old-3.png" width="300"><img src="images/mastkin-old-4.png" width="300">
+<img src="images/mastkin-old-1.png" width="300"><img src="images/mastkin-old-2.png" width="300">
+</p>
+<p align="center">
+<img src="images/mastkin-old-3.png" width="300"><img src="images/mastkin-old-4.png" width="300">
 </p>
 
-Not having access to the original photos, I've attempted to map the colours to something that works with the game. It is in no way meant to be accurate (given no one knows how the game looked) but it is clearly closer to an actual game colour scheme.
+Not having access to the original photos, I've attempted to map the colours to something that works with the game. It is in no way meant to be accurate (given no one knows how the game looked) but it is clearly closer to an actual game colour scheme. For example:
+
+<p align="center">
+<img src="images/mastkin-1.png" width="300"><img src="images/mastkin-2.png" width="300">
+</p>
+<p align="center">
+<img src="images/mastkin-3.png" width="300"><img src="images/mastkin-4.png" width="300">
+</p>
 
 Interestingly, I suspect the sky was meant to be red in the original, as it would make the bottom part (a beating heart) make more sense. But the game looks weird with a red sky, so I've gone for a more traditional blue. If we can find out the original colours we could improve on this (I've tried to contact the original author of the game but have not had any luck).
 
