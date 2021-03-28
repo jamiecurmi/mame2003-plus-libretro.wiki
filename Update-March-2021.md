@@ -25,8 +25,8 @@ Taito game. Galaxian clone on invaders hardware. Has a more accurate colour over
 # Sound
 Added sound to the games:
 * invrvnge and invrvgea
-* schasrcv.
+* schasrcv
 * lupin3
 * ballbomb
-* rollingc
+* rollingc (this includes both Rolling Crash AND Moon Base)
 * yosakdon and yosakdoa.
